@@ -159,6 +159,7 @@ p{color:var(--text2)}
 .product-wishlist:hover{transform:scale(1.1)}
 .product-wishlist.active svg{fill:var(--rose-gold)}
 .product-actions{position:absolute;bottom:0;left:0;right:0;display:flex;gap:8px;padding:12px;transform:translateY(100%);transition:transform .3s var(--ease);z-index:2}
+.product-actions .btn{flex:1;min-width:0;justify-content:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .product-card:hover .product-actions{transform:translateY(0)}
 .product-info{padding:16px 20px 20px}
 .product-name{font-family:var(--heading);font-size:1rem;font-weight:500;margin-bottom:8px;cursor:pointer;transition:color .3s}
@@ -379,6 +380,7 @@ p{color:var(--text2)}
 .hero-content{max-width:380px}
 .hero-content h1{font-size:clamp(1.8rem,4vw,2.6rem)}
 .hero-content p{font-size:.93rem;max-width:360px}
+.product-actions .btn-sm{padding:7px 14px;font-size:.78rem}
 .section{padding:50px 0}
 .footer-grid{grid-template-columns:1fr;gap:28px}
 .form-row{grid-template-columns:1fr}
@@ -409,6 +411,8 @@ p{color:var(--text2)}
 .hero-btns{flex-direction:column;align-items:center;width:100%;gap:12px}
 .hero-btns .btn-primary,.hero-btns .btn-secondary{width:100%;max-width:280px;text-align:center;justify-content:center}
 .product-img{height:220px}
+.product-actions{gap:6px;padding:10px}
+.product-actions .btn-sm{padding:6px 12px;font-size:.75rem;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .cat-img{height:200px}
 .coll-card{min-height:220px}
 .coll-info{padding:18px}
